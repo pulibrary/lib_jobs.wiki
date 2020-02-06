@@ -39,6 +39,7 @@
 1. Fix any bugs found when running tests in sfx_worldcat
 1. Created and ran playbook for production (lib-jobs-prod1.princeton.edu) in princeton_ansible
 1. Installed capistrano in sfx_worldcat and used it to deploy sfx_worldcat to servers
+1. SSHed onto the server and ran sfx_worldcat see [running sfxworld_cat instructions](https://github.com/pulibrary/sfx_worldcat#to-run-the-script-on-the-server)
 
 ## Troubleshooting
 
