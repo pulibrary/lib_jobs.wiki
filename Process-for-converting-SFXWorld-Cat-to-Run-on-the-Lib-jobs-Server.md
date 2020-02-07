@@ -10,14 +10,14 @@
 1. two playbooks one for each server (Generally each server set staging & prod)
 1. Playbook points to role(s), and variable files (`princeton_ansible/group_vars/lib-jobs`)
    * pulibrary.lib-jobs - Setup the infrastructure for the server
-     * includes dependent roles
+     * includes dependent roles [see here](https://github.com/pulibrary/princeton_ansible/blob/master/roles/pulibrary.lib-jobs/meta/main.yml#L15)
          * ruby
          * deploy user
          * database
      * additional tasks
-         * add in ruby ruby_app_config
-         * add in directory structure for sfx capistrano
-         * added a library
+         * add in ruby ruby_app_config [see here](https://github.com/pulibrary/princeton_ansible/blob/master/roles/pulibrary.lib-jobs/tasks/main.yml#L4)
+         * add in directory structure for sfx capistrano [see here](https://github.com/pulibrary/princeton_ansible/blob/master/roles/pulibrary.lib-jobs/tasks/main.yml#L11)
+         * added a library [see here](https://github.com/pulibrary/princeton_ansible/blob/master/roles/pulibrary.lib-jobs/tasks/main.yml#L18)
 
 ## Steps
 
